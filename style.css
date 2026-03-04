@@ -1,0 +1,58 @@
+.home{
+    background-color: red;
+    
+}
+.home h1{
+    color: white;
+    display: inline-block;
+    font-size: 20px;
+}
+nav{
+    display: inline-block;
+}
+nav ul{
+    list-style: none;
+}
+nav li{
+    display: inline-block;
+    margin-left: 35px;
+}
+nav a{
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+}
+nav a:hover{
+    color: white;
+    text-decoration: underline;
+}
+
+.image,.news {
+    display: inline-block;
+    vertical-align: top;
+}
+
+.image {
+    margin-top: 30px;
+    width: 40%;        
+}
+
+.image img {
+    width: 100%;      
+    border: 2px solid black;
+}
+
+.news {
+    width: 55%;       
+}
+
+.news h1 {
+    color: red;
+    font-size: 40px;
+    font-family:serif;
+    margin-left: 30px;
+}
+.news p{
+    text-align:justify;
+    margin-left: 30px;
+}
